@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeURL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Header -->
+    <header>
+      <div class="logo">
+        <div class="logo-icon">S</div>
+        <span class="logo-text">SafeURL<span class="dot">.</span></span>
+      </div>
+      <div id="auth-status"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+      <!-- Current Tab Section -->
+      <div class="section" id="current-tab-section">
+        <div class="section-label">Current Tab</div>
+        <div id="current-url" class="url-display">Loading...</div>
+        <button id="scan-btn" class="btn btn-primary">
+          <span class="btn-icon">🔍</span>
+          Scan This URL
+        </button>
+        <div id="result-area"></div>
+      </div>
+
+      <!-- Custom URL Section -->
+      <div class="section">
+        <div class="section-label">Custom URL Check</div>
+        <div class="input-row">
+          <input type="text" id="custom-url" placeholder="https://suspicious-site.com" />
+          <button id="custom-scan-btn" class="btn btn-sm">Scan</button>
+        </div>
+      </div>
+
+      <!-- Auto Scan Toggle -->
+      <div class="section">
+        <div class="toggle-row">
+          <div>
+            <div class="toggle-label">Auto Scan</div>
+            <div class="toggle-desc">Har website automatically check ho</div>
+          </div>
+          <label class="toggle">
+            <input type="checkbox" id="auto-scan-toggle">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </div>
+
+    </main>
+
+    <!-- Auth Section -->
+    <div id="auth-section">
+      <div class="auth-divider">Login karke history save karo</div>
+      <div id="auth-form">
+        <input type="email" id="login-email" placeholder="Email" class="auth-input" />
+        <input type="password" id="login-password" placeholder="Password" class="auth-input" />
+        <button id="login-btn" class="btn btn-outline-sm">Login</button>
+      </div>
+      <div id="logged-in-info" style="display:none">
+        <div id="user-name-display"></div>
+        <button id="logout-btn" class="btn btn-outline-sm">Logout</button>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+      <a href="http://localhost:3000" target="_blank">Open Web App ↗</a>
+      <span>FYP-2 | KFUEIT</span>
+    </footer>
+
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

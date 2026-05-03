@@ -1,0 +1,20 @@
+# Dependencies
+node_modules/
+dist/
+build/
+
+# Python Virtual Environments & Cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Environment Variables
+.env
+
+# Large Model Files (Optional, but recommended if they exceed 100MB)
+ml_model/*.joblib
+
+# OS Files
+.DS_Store
+Thumbs.db

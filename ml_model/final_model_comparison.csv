@@ -1,0 +1,4 @@
+Model,Training Data,Accuracy
+Random Forest,Full merged dataset,0.9176746459275323
+XGBoost,Full merged dataset,0.9154018518864725
+Hybrid RF + XGBoost,Full merged dataset,0.9196990617713906
